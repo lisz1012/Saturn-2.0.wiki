@@ -1,0 +1,2 @@
+# Overview
+Saturn-2.0 recommends interesting places and events around a user's area. It can search for the events and places, preserve user's favorites and recommend the related places and events according to his(her) favorite list. To search for all places and events around, Ticket Master API is called. MySQL DB is used to hold the event, user, favorite and event category info. Tomcat is used as a web server / container in this project. The current 2.0 version is migrated from the project Saturn, it onboraded Gradle in the migration.
